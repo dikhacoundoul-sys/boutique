@@ -1,0 +1,615 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap");
+
+:root {
+    --primary: #e8bfcb;
+    --secondary: #e8d8c3;
+    --background: #fffaf8;
+    --text: #49343b;
+    --accent: #a86f82;
+}
+
+body {
+    background-color: var(--background);
+    color: var(--text);
+    font-family: "DM Sans", sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: "Playfair Display", serif;
+}
+
+.btn-dija {
+    background-color: var(--accent);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 12px 25px;
+    transition: 0.3s;
+}
+
+.btn-dija:hover {
+    background-color: var(--text);
+    color: white;
+}
+
+.text-dija {
+    color: var(--accent);
+}
+
+.bg-dija {
+    background-color: var(--primary);
+}
+
+/* BANNIÈRE D'ACCUEIL */
+.hero-section {
+    background: linear-gradient(120deg, #fff1f4, #f5e9df);
+}
+
+.hero-image {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 25px;
+}
+
+/* CATÉGORIES */
+.category-card {
+    background: white;
+    padding: 25px 10px;
+    border-radius: 18px;
+    box-shadow: 0 4px 15px rgba(73, 52, 59, 0.06);
+    transition: 0.3s;
+}
+
+.category-card:hover {
+    transform: translateY(-5px);
+}
+
+.category-card span {
+    font-size: 35px;
+}
+
+.category-card h5 {
+    margin-top: 10px;
+    margin-bottom: 0;
+}
+
+/* PRODUITS */
+.product-card {
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(73, 52, 59, 0.07);
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-image {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+/* À PROPOS */
+.about-section {
+    background-color: #f5e9df;
+}
+
+/* FOOTER */
+footer {
+    background: white;
+}
+
+/* PETITS ÉCRANS */
+@media (max-width: 576px) {
+    .hero-image {
+        height: 260px;
+    }
+
+    .hero-section h1 {
+        font-size: 2.2rem;
+    }
+
+    .product-image {
+        height: 160px;
+    }
+}
+
+/* AUTHENTIFICATION DIJA BEAUTY */
+
+.auth-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #fffafa, #f5e6e9, #f3e8dc);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 15px;
+}
+
+.auth-container {
+    width: 100%;
+    max-width: 480px;
+}
+
+.auth-brand {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.auth-brand a {
+    font-family: "Playfair Display", serif;
+    font-size: 32px;
+    font-weight: bold;
+    color: var(--accent);
+    text-decoration: none;
+}
+
+.auth-brand p {
+    color: var(--text);
+    margin-top: 5px;
+}
+
+.auth-card {
+    background: white;
+    padding: 35px;
+    border-radius: 22px;
+    box-shadow: 0 10px 35px rgba(73, 52, 59, 0.1);
+}
+
+.auth-card h1 {
+    font-size: 30px;
+    color: var(--text);
+}
+
+.auth-icon {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    background: #f9e7ed;
+    color: var(--accent);
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.auth-input {
+    border: 1px solid #ead9df;
+    border-radius: 12px;
+    padding: 12px 14px;
+}
+
+.auth-input:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 0.2rem rgba(168, 111, 130, 0.15);
+}
+
+.auth-link {
+    color: var(--accent);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.auth-link:hover,
+.back-link:hover {
+    text-decoration: underline;
+}
+
+.back-link {
+    color: #806b71;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+@media (max-width: 576px) {
+    .auth-card {
+        padding: 25px 20px;
+    }
+
+    .auth-brand a {
+        font-size: 27px;
+    }
+}
+
+/* ESPACE CLIENT DIJA BEAUTY */
+
+.dashboard-welcome {
+    background: linear-gradient(120deg, #fff0f4, #f4e8dc);
+    padding: 35px;
+    border-radius: 20px;
+}
+
+.dashboard-welcome h1 {
+    color: var(--text);
+}
+
+.dashboard-card {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(73, 52, 59, 0.06);
+    height: 100%;
+}
+
+.profile-avatar {
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+    background: #f8e4eb;
+    color: var(--accent);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 35px;
+    font-weight: bold;
+    margin: auto;
+}
+
+.dashboard-link {
+    display: block;
+    text-decoration: none;
+    color: var(--text);
+    padding: 13px;
+    border-radius: 10px;
+    margin-bottom: 8px;
+    transition: 0.2s;
+}
+
+.dashboard-link:hover,
+.dashboard-link.active {
+    background: #f9e9ee;
+    color: var(--accent);
+}
+
+.dashboard-link span {
+    margin-right: 10px;
+}
+
+.profile-info {
+    background: #fff9fa;
+    padding: 18px;
+    border-radius: 12px;
+    height: 100%;
+}
+
+.profile-info small {
+    color: #927e84;
+}
+
+.profile-info p {
+    font-weight: 600;
+    margin: 8px 0 0;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 576px) {
+    .dashboard-welcome {
+        padding: 25px 20px;
+    }
+
+    .dashboard-card {
+        padding: 22px 18px;
+    }
+}
+/* Page détails produit */
+
+.product-detail-image {
+    width: 100%;
+    height: 480px;
+    background-color: #f9e9ee;
+    border-radius: 25px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.product-detail-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 15px;
+}
+
+.product-detail-placeholder {
+    font-size: 100px;
+}
+
+.product-description {
+    line-height: 1.8;
+    color: #6b555d;
+}
+
+@media (max-width: 768px) {
+    .product-detail-image {
+        height: 320px;
+    }
+}
+.logo-dija {
+    width: 140px;
+    height: 65px;
+    object-fit: contain;
+}
+/* Images du panier */
+
+.cart-product-image {
+    width: 100%;
+    height: 130px;
+    object-fit: contain;
+    background-color: #fdf5f7;
+    border-radius: 15px;
+}
+
+.cart-product-placeholder {
+    height: 130px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #fdf5f7;
+    border-radius: 15px;
+    font-size: 45px;
+}
+/* Page de livraison */
+.checkout-product-image {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+    background-color: #fdf5f7;
+    border-radius: 12px;
+    padding: 5px;
+}
+
+.checkout-product-image img {
+    max-width: 100%;
+}
+
+.form-control {
+    border-radius: 12px;
+    padding: 12px;
+    border: 1px solid #ead9df;
+}
+
+.form-control:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 0.2rem rgba(168, 111, 130, 0.15);
+}
+/* Administration Dija Beauty */
+
+.admin-stat-card {
+    background: #fff;
+    border: 1px solid #f1dce5;
+    border-radius: 18px;
+    padding: 22px;
+    height: 100%;
+    box-shadow: 0 4px 15px rgba(80, 30, 50, 0.04);
+}
+
+.admin-stat-card span {
+    color: #777;
+    font-size: 14px;
+}
+
+.admin-stat-card h2 {
+    color: #a64d79;
+    font-size: 30px;
+    font-weight: 700;
+    margin: 12px 0 5px;
+}
+
+.admin-stat-card small {
+    color: #999;
+}
+
+.table thead th {
+    color: #80516a;
+    background: #fff6f9;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.table td {
+    padding-top: 16px;
+    padding-bottom: 16px;
+}
+/* Gestion des produits */
+
+.admin-product-image {
+    width: 65px;
+    height: 65px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 1px solid #f1dce5;
+}
+
+.admin-product-placeholder {
+    width: 65px;
+    height: 65px;
+    border-radius: 12px;
+    background: #fff1f6;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+}
+/* Tableau de bord administrateur */
+
+.admin-quick-link {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    background: #fff;
+    border: 1px solid #f1dce5;
+    border-radius: 16px;
+    text-decoration: none;
+    color: #49333e;
+    transition: 0.2s ease;
+}
+
+.admin-quick-link:hover {
+    transform: translateY(-3px);
+    border-color: #c77b9d;
+    box-shadow: 0 6px 18px rgba(80, 30, 50, 0.08);
+}
+
+.admin-quick-link > span {
+    font-size: 28px;
+}
+
+.admin-quick-link small {
+    display: block;
+    color: #888;
+    margin-top: 4px;
+}
+
+.admin-list-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 16px 0;
+    border-bottom: 1px solid #f3e8ed;
+}
+
+.admin-list-item:last-child {
+    border-bottom: none;
+}
+/* Notifications Dija Beauty */
+.nav-link .badge {
+    font-size: 11px;
+    vertical-align: top;
+    margin-left: 3px;
+}
+
+.nav-link:hover {
+    color: var(--dija-primary, #c45b83);
+}
+
+/* =====================================
+   PAIEMENT DIJA BEAUTY
+===================================== */
+
+.payment-option {
+    border: 1px solid #eadde2;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    background: #fff;
+}
+
+.payment-option:hover {
+    border-color: #c45b83;
+    background: #fff8fa;
+}
+
+.payment-option:has(input:checked) {
+    border: 2px solid #c45b83;
+    background: #fff8fa;
+}
+
+.payment-option input {
+    width: 19px;
+    height: 19px;
+    cursor: pointer;
+}
+
+.payment-wave-icon {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: #1dc8a0;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+/* Notifications Dija Beauty */
+.notification-unread {
+    border-left: 4px solid #c45b83 !important;
+    background-color: #fffafd;
+}
+.notification-icon {
+    width: 52px;
+    height: 52px;
+    min-width: 52px;
+    border-radius: 50%;
+    background: #fff0f5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+}
+
+.notification-unread .notification-icon {
+    background: #fce4ed;
+}
+
+/* Navigation Bootstrap Icons - Dija Beauty */
+.navbar .nav-link {
+    font-weight: 500;
+    transition: color 0.25s ease;
+}
+
+.navbar .nav-link i {
+    font-size: 18px;
+    color: #c45b83;
+}
+
+.navbar .nav-link:hover {
+    color: #c45b83;
+}
+
+.navbar .nav-link:hover i {
+    transform: translateY(-2px);
+}
+
+.navbar .nav-link i {
+    transition: transform 0.25s ease;
+}
+
+.notification-counter {
+    font-size: 9px;
+    padding: 4px 5px;
+    border: 2px solid white;
+}
+.payment-method-icon {
+    width: 45px;
+    height: 45px;
+    min-width: 45px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+}
+
+.cash-icon {
+    background: #e8f6ed;
+    color: #299653;
+}
+.payment-wave-icon {
+    width: 45px;
+    height: 45px;
+    min-width: 45px;
+    border-radius: 50%;
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.payment-wave-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}

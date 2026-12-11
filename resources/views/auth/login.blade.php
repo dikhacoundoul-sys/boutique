@@ -43,7 +43,6 @@
                 @csrf
 
                 <div class="mb-3">
-                    <label class="form-label">Adresse e-mail</label>
                     <input type="email" name="email"
                         value="{{ old('email') }}"
                         class="form-control auth-input"
@@ -51,7 +50,6 @@
                 </div>
 
                 <div class="mb-3">
-                    <label class="form-label">Mot de passe</label>
                     <input type="password" name="password"
                         class="form-control auth-input"
                         placeholder="Votre mot de passe" required>
